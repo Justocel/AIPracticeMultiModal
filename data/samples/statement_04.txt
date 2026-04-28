@@ -1,0 +1,7 @@
+BANK STATEMENT
+Account Holder: Laura Mendes
+Statement Period: 2026/03
+Opening Balance: ARS 850000,00
+Credits: ARS 220000,00
+Debits: ARS 90000,00
+Ending Balance: ARS 980000,00

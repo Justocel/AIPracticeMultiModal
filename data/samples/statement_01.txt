@@ -1,0 +1,7 @@
+BANK STATEMENT
+Account Holder: Maria Perez
+Statement Period: 2026-03-01 to 2026-03-31
+Opening Balance: USD 6,200.00
+Credits: USD 2,100.00
+Debits: USD 1,530.00
+Ending Balance: USD 6,770.00

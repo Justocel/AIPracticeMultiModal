@@ -1,0 +1,7 @@
+Statement
+Account Holder: J. Thompson
+Statement Period: March 2026
+Opening Balance: EUR 1.200,00
+Credits: EUR 450,00
+Debits: EUR 200,00
+Closing Balance: EUR 1.450,00

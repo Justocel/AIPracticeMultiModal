@@ -1,0 +1,9 @@
+INVOICE
+Vendor: BioTech Components
+Customer: Medline Group
+Invoice Number: INV-1003
+Issue Date: March 05, 2026
+Due Date: March 25, 2026
+Subtotal: EUR 2.450,00
+IVA: EUR 514,50
+Total Due: EUR 2.964,50

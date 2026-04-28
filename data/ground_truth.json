@@ -1,0 +1,12 @@
+{
+  "invoice_01.txt": {"document_type": "invoice", "invoice_number": "INV-1001", "total": "1452.00"},
+  "invoice_02.txt": {"document_type": "invoice", "invoice_number": "INV-1002", "total": "1186.41"},
+  "invoice_03.txt": {"document_type": "invoice", "invoice_number": "INV-1003", "total": "2964.50"},
+  "invoice_04.txt": {"document_type": "invoice", "invoice_number": "INV-1004", "total": "6000.00"},
+  "invoice_05.txt": {"document_type": "invoice", "invoice_number": "INV-1005", "total": "907.50"},
+  "statement_01.txt": {"document_type": "bank_statement", "account_holder": "Maria Perez", "ending_balance": "6770.00"},
+  "statement_02.txt": {"document_type": "bank_statement", "account_holder": "J. Thompson", "ending_balance": "1450.00"},
+  "statement_03.txt": {"document_type": "bank_statement", "account_holder": "Nimbus Tech Ltd", "ending_balance": "12450.20"},
+  "statement_04.txt": {"document_type": "bank_statement", "account_holder": "Laura Mendes", "ending_balance": "980000.00"},
+  "statement_05.txt": {"document_type": "bank_statement", "account_holder": "West Harbor Inc", "ending_balance": "44001.09"}
+}

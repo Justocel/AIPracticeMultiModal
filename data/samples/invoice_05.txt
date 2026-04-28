@@ -1,0 +1,9 @@
+INVOICE
+From: Pixel Studio
+Bill To: Green Farm
+Invoice Number: INV-1005
+Issue Date: 2026-03-11
+Due Date: 2026-03-26
+Subtotal: USD 750.00
+Tax: USD 157.50
+Total: USD 907.50

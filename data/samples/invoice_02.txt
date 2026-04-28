@@ -1,0 +1,9 @@
+Invoice
+From: Northwind Consulting
+Bill To: Atlas Foods
+Invoice No: INV-1002
+Invoice Date: 03/03/2026
+Due Date: 03/20/2026
+Subtotal: USD 980.50
+VAT: USD 205.91
+Total Amount: USD 1186.41

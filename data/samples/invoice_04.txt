@@ -1,0 +1,9 @@
+Invoice
+Vendor: Aero Logistics
+Customer: Portline
+Invoice Number: INV-1004
+Issue Date: 2026/03/10
+Due Date: 2026/03/30
+Subtotal: GBP 5000.00
+Tax: GBP 1000.00
+Total: GBP 6000.00
